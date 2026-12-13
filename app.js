@@ -6,6 +6,24 @@ const entries = [
   {
     type: 'artigos',
     subject: 'Sistemas auxiliares',
+    title: 'Caldeiras auxiliares marítimas',
+    summary: 'Como caldeiras auxiliares geram vapor em navios-tanque e FPSOs, com foco em operação, tratamento de água e segurança.',
+    articlePage: 'Caldeiras_Auxiliares_Maritimas.html',
+    download: 'assets/Caldeiras_Auxiliares_Maritimas.pdf',
+    cta: 'Baixar artigo em PDF'
+  },
+  {
+    type: 'artigos',
+    subject: 'Sistemas auxiliares',
+    title: 'Bombas de carga acionadas por turbinas a vapor',
+    summary: 'Como o sistema transfere petróleo cru e por que o acionamento a vapor é usado em navios-tanque e FPSOs.',
+    articlePage: 'Sobre_os_Mares_Bombas_de_Carga.html',
+    download: 'assets/Sobre_os_Mares_Bombas_de_Carga.pdf',
+    cta: 'Baixar artigo em PDF'
+  },
+  {
+    type: 'artigos',
+    subject: 'Sistemas auxiliares',
     title: 'Produção de água a bordo: destiladores e unidades de osmose reversa',
     summary: 'Como navios e unidades offshore produzem água doce, controlam sua qualidade e monitoram o desempenho dos equipamentos.',
     articlePage: 'producao_de_agua_sobre_os_mares.html',

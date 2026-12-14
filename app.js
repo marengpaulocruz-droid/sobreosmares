@@ -1,8 +1,10 @@
-const types = { todos: 'Todos', artigos: 'Artigos', videos: 'Vídeos', cursos: 'Cursos', manuais: 'Manuais', diagnosticos: 'Diagnóstico de falhas', recursos: 'Recursos', downloads: 'Downloads' };
+const types = { todos: 'Todos', artigos: 'Artigos', videos: 'Vídeos', cursos: 'Cursos', manuais: 'Manuais', diagnosticos: 'Diagnóstico de falhas', recursos: 'Recursos', downloads: 'Downloads', testes: 'Teste seus conhecimentos' };
 const labels = { artigos: 'Artigo', videos: 'Vídeos externos', cursos: 'Minicurso', manuais: 'Manual do fabricante', diagnosticos: 'Caso de diagnóstico', recursos: 'Recurso' };
 const subjects = ['Geração elétrica', 'Motores diesel', 'Sistemas auxiliares', 'Segurança', 'Manutenção'];
 const woodward = 'https://www.woodward.com/products/wp-content/uploads/sites/3/2024/08/82389_U.pdf';
 const entries = [
+ {type:'testes',label:'Simulado',subject:'Sistemas auxiliares',title:'Bombas centrífugas',summary:'40 questões comentadas sobre operação e manutenção em navios e plataformas.',url:'bombas-centrifugas.html',cta:'Iniciar simulado'},
+ {type:'testes',label:'Google Forms',title:'Questionário Sobre os Mares',url:'https://docs.google.com/forms/d/1ToghdGt_aO1ApPfTM0ZhJqz9QXLXIqJHauTbEWMQS1U/viewform',cta:'Responder no Google Forms'},
   {
     type: 'artigos',
     subject: 'Sistemas auxiliares',
